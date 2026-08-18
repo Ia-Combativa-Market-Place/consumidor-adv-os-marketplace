@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '[consumidor-adv-os] Direito do Consumidor carregado. Use /consumidor para abrir o caso — o master identifica se você move ou defende.'"
+          }
+        ]
+      }
+    ]
+  }
+}

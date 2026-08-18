@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "consumidor-adv-os-marketplace",
+  "description": "Marketplace oficial do plugin Consumidor Adv-OS — Direito do Consumidor brasileiro pelos dois lados.",
+  "owner": {
+    "name": "IA Combativa"
+  },
+  "plugins": [
+    {
+      "name": "consumidor-adv-os",
+      "source": "./consumidor-adv-os",
+      "description": "Sistema operacional do advogado de Direito do Consumidor brasileiro — os dois lados. CDC ponta-a-ponta, Juizado Especial Cível completo, saúde suplementar contratual, práticas abusivas e cobrança, superendividamento, consumo digital, setoriais de volume, defesa do fornecedor e camada administrativa (PROCON e consumidor.gov.br). O orquestrador identifica no próprio pedido se você move a ação pelo consumidor ou defende a empresa, e cada tese nasce em par: ataque e defesa. Carrega a lei-seca capturada da fonte oficial e um protocolo anti-alucinação com treze travas de defasagem.",
+      "author": {
+        "name": "IA Combativa"
+      }
+    }
+  ]
+}

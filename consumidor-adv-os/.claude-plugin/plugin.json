@@ -1,0 +1,8 @@
+{
+  "name": "consumidor-adv-os",
+  "version": "0.1.0",
+  "description": "Sistema operacional do advogado de Direito do Consumidor brasileiro — os dois lados. CDC ponta-a-ponta, Juizado Especial Cível completo, saúde suplementar contratual, superendividamento, consumo digital e camada administrativa (PROCON e consumidor.gov.br). O orquestrador identifica no próprio pedido se você move a ação pelo consumidor ou defende o fornecedor, e cada tese nasce em par: ataque e defesa.",
+  "author": {
+    "name": "IA Combativa"
+  }
+}
