@@ -8,7 +8,7 @@ Orquestrador `consumidor-master`. 48 skills em 10 camadas.
 
 1. **Nenhuma citação sem lastro no `context/`.** Súmula, tema, artigo, resolução ou prazo que não
    estiver nos anexos não é citado — escreve-se `[VERIFICAR]`.
-2. **As treze travas de `context/travas-defasagem.md` são inegociáveis.** Cada uma nasceu de erro
+2. **As catorze travas de `context/travas-defasagem.md` são inegociáveis.** Cada uma nasceu de erro
    real medido em 18/08/2026, não de suposição.
 3. **Toda skill de contencioso escreve os dois lados.** O produto é dual por estrutura, não por
    cortesia.
