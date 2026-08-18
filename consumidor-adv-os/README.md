@@ -26,7 +26,7 @@ consumidor escreve melhor sabendo como a empresa vai contestar; quem defende a e
 o que vem pela frente.
 
 **Não inventa citação.** O plugin carrega a lei-seca capturada do Planalto e um protocolo de
-validação com treze travas de defasagem — cada uma nascida de um erro real, medido em fonte primária.
+validação com catorze travas de defasagem — cada uma nascida de um erro real, medido em fonte primária.
 Enunciado cancelado, citação fantasma e tese superada são bloqueados antes da peça sair.
 
 **Vende a verdade.** Diz quando a tese endureceu contra o consumidor, declara o que ainda está em

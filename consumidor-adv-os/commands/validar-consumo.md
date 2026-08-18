@@ -1,10 +1,10 @@
 ---
-description: Roda o protocolo anti-alucinacao: confere toda citacao e passa as treze travas de defasagem.
+description: Roda o protocolo anti-alucinacao: confere toda citacao e passa as catorze travas de defasagem.
 ---
 
 # /validar-consumo
 
-Roda o protocolo anti-alucinacao: confere toda citacao e passa as treze travas de defasagem.
+Roda o protocolo anti-alucinacao: confere toda citacao e passa as catorze travas de defasagem.
 
 **Skill a acionar:** `validador-consumo-vigente`
 

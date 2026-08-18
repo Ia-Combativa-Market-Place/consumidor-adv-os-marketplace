@@ -38,7 +38,7 @@ Orquestrador. Você descreve o caso em português; ele decide o lado, o rito e a
 
 ## Antes de entregar — as duas travas de saída
 
-1. **`validador-consumo-vigente`** — confere cada citação contra os anexos e passa as treze travas
+1. **`validador-consumo-vigente`** — confere cada citação contra os anexos e passa as catorze travas
    de defasagem. Sem selo, não sai.
 2. **`suprema-corte-consumidor`** — auditoria R1-R4 de excelência.
 

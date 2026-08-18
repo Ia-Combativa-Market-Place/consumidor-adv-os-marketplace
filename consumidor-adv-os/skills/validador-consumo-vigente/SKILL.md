@@ -2,7 +2,7 @@
 name: validador-consumo-vigente
 description: >
   Protocolo anti-alucinação do plugin. Roda ANTES de qualquer peça, parecer ou defesa sair: confere cada
-  súmula, tema, artigo, resolução e prazo contra os anexos oficiais do plugin e contra treze travas de
+  súmula, tema, artigo, resolução e prazo contra os anexos oficiais do plugin e contra catorze travas de
   defasagem medidas em fonte primária. Bloqueia enunciado cancelado, citação fantasma, tese superada e
   número de resolução decorado. Emite o selo de validação — sem ele, nenhuma peça é entregue.
   Aciona: validar citação, essa súmula ainda vale, conferir tese, o número está certo, revisar antes de
@@ -20,7 +20,7 @@ Súmula, tema, artigo, resolução ou prazo que **não estiver confirmado** nos 
 plugin **não é citado**. Escreva `[VERIFICAR]` e siga. Enunciado inventado em peça é dano ao cliente
 do comprador.
 
-## As treze travas — confira uma a uma
+## As catorze travas — confira uma a uma
 
 O detalhamento com fonte e data está em `context/travas-defasagem.md`. Resumo operacional:
 
@@ -55,7 +55,7 @@ que está lá). Se o controle falhar, é a sua busca que está quebrada, não o 
 
 1. **Liste** toda citação da peça: lei + artigo + ano · tribunal + número + data · resolução + número + ano.
 2. **Confronte** cada uma com o anexo correspondente em `context/`.
-3. **Passe as treze travas.** Qualquer batida → corrija antes de seguir.
+3. **Passe as catorze travas.** Qualquer batida → corrija antes de seguir.
 4. **Marque o que não fechou** com `[VERIFICAR]` — não apague, não preencha de memória.
 5. **Declare o que está em disputa.** Achado 🟡 do corpus vira aviso na peça, não escolha escondida.
 6. **Emita o selo**: citações conferidas, travas passadas, pendências declaradas.
